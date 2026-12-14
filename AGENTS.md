@@ -13,3 +13,4 @@ Các quyết định sản phẩm và giao diện cần tuân thủ khi phát tr
 9. **Hỏi xác nhận trước khi hủy lịch**: Khi bấm `Hủy lịch`, phải hiển thị hộp thoại xác nhận bằng tiếng Việt trước khi thực hiện hủy; nếu người dùng từ chối/đóng xác nhận thì lịch vẫn giữ trạng thái `Đã đặt`.
 10. **Hủy lịch đổi trạng thái, không xóa dòng**: Sau khi xác nhận hủy, lịch vẫn còn trên `Lịch của tôi` với nhãn `Đã hủy` và mất nút `Hủy lịch` (tải lại trang vẫn giữ nguyên), đồng thời khung giờ đó không còn tính là đã đặt trên `Phòng họp` và có thể đặt lại.
 11. **Không chép dữ liệu giả từ mockup**: Không đưa tên, ảnh hay dữ liệu minh họa chỉ có trong ảnh thiết kế (như `Ôn tập sprint`) vào ứng dụng; các màn hình chỉ hiển thị dữ liệu thực từ API.
+12. **Lỗi tải phòng trên form**: Khi GET /api/rooms thất bại, màn Đặt phòng hiện thông báo tiếng Việt và vô hiệu hóa nút gửi khi chưa có phòng.
